@@ -1,0 +1,262 @@
+{
+  "name": "Dark Medieval Piano",
+  "category": "Forgotten Darkness",
+  "author": "ABYSSAL Factory",
+  "description": "Dull nocturnal piano soaked in aged cassette warmth and cathedral tail.",
+  "playMode": 0,
+  "synthMode": 4,
+  "glideTime": 0.01,
+  "velocitySens": 0.72,
+  "masterVolume": 0.9,
+  "osc": [
+    {
+      "engine": 2,
+      "wave": 6,
+      "sample": 3,
+      "oct": 0,
+      "semi": 0,
+      "fine": 0.0,
+      "detune": 0.05,
+      "level": 0.9,
+      "phase": 0.0,
+      "unison": 1,
+      "wtPos": 0.25,
+      "sub": 0.0,
+      "noise": 0.0,
+      "pan": 0.0
+    },
+    {
+      "engine": 1,
+      "wave": 0,
+      "sample": 9,
+      "oct": -1,
+      "semi": 0,
+      "fine": 0.0,
+      "detune": 0.0,
+      "level": 0.25,
+      "phase": 0.0,
+      "unison": 1,
+      "wtPos": 0.0,
+      "sub": 0.0,
+      "noise": 0.0,
+      "pan": 0.0
+    },
+    {
+      "engine": 2,
+      "wave": 0,
+      "sample": 9,
+      "oct": 0,
+      "semi": 0,
+      "fine": 0.0,
+      "detune": 0.0,
+      "level": 0.0,
+      "phase": 0.0,
+      "unison": 1,
+      "wtPos": 0.0,
+      "sub": 0.0,
+      "noise": 0.0,
+      "pan": 0.0
+    }
+  ],
+  "filter": {
+    "type": 0,
+    "cutoff": 1350.0,
+    "res": 0.1,
+    "drive": 0.12,
+    "envAmt": 0.2,
+    "keyTrack": 0.35
+  },
+  "ampEnv": {
+    "a": 0.008,
+    "d": 2.0,
+    "s": 0.16,
+    "r": 2.8
+  },
+  "fltEnv": {
+    "a": 0.02,
+    "d": 1.0,
+    "s": 0.5,
+    "r": 1.0
+  },
+  "pitEnv": {
+    "a": 0.01,
+    "d": 0.25,
+    "s": 0.0,
+    "r": 0.3,
+    "amt": 0.0
+  },
+  "lfo1": {
+    "shape": 0,
+    "rate": 0.18,
+    "depth": 0.12
+  },
+  "lfo2": {
+    "shape": 5,
+    "rate": 0.05,
+    "depth": 0.1
+  },
+  "mod": [
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ]
+  ],
+  "macros": {
+    "darkness": 0.0,
+    "decay": 0.0,
+    "ruins": 0.0,
+    "frost": 0.0,
+    "depth": 0.0,
+    "ancient": 0.0,
+    "drone": 0.0,
+    "instability": 0.0,
+    "dust": 0.0,
+    "void": 0.0,
+    "masterRuins": 0.0,
+    "masterCathedral": 0.0,
+    "masterTape": 0.0,
+    "masterFrost": 0.0,
+    "masterForgotten": 0.0
+  },
+  "ruins": {
+    "amount": 0.0,
+    "mech": 0.0,
+    "tapeWear": 0.0,
+    "sigDecay": 0.0,
+    "pitchDrift": 0.0,
+    "volInstab": 0.0,
+    "freqLoss": 0.0,
+    "crackle": 0.0,
+    "dust": 0.0,
+    "static": 0.0,
+    "analogDmg": 0.0,
+    "digital": 0.0,
+    "bitDepth": 16.0,
+    "srReduce": 0.0,
+    "clockInstab": 0.0,
+    "tubeDrive": 0.0,
+    "transDrive": 0.0
+  },
+  "cathedral": {
+    "amount": 0.52,
+    "size": 0.78,
+    "time": 0.72,
+    "early": 0.4,
+    "late": 0.65,
+    "diffusion": 0.7,
+    "damping": 0.6,
+    "preDelay": 18.0,
+    "width": 0.75,
+    "distance": 0.15,
+    "darkness": 0.66,
+    "lowRes": 0.2,
+    "lowCut": 55.0,
+    "highCut": 5200.0,
+    "infinite": false,
+    "convMix": 0.0,
+    "ir": 0
+  },
+  "tape": {
+    "amount": 0.44,
+    "model": 0,
+    "sat": 0.2,
+    "wow": 0.26,
+    "flutter": 0.1,
+    "speed": 1.0,
+    "age": 0.2,
+    "hiss": 0.18,
+    "crackle": 0.05,
+    "dropouts": 0.0,
+    "noiseFloor": 0.08,
+    "freqLoss": 0.4,
+    "headBump": 0.42,
+    "stereoInstab": 0.1,
+    "magDmg": 0.05,
+    "stop": false
+  },
+  "frost": {
+    "amount": 0.0,
+    "iceRes": 0.25,
+    "width": 0.65,
+    "coldFlt": 0.4,
+    "mod": 0.2,
+    "air": 0.15,
+    "delay": 0.25,
+    "crystal": 0.25,
+    "temp": 0.35,
+    "wind": 0.1
+  },
+  "fx": {
+    "dist": 0.0,
+    "sat": 0.06,
+    "chorusMix": 0.0,
+    "chorusRate": 0.3,
+    "chorusDepth": 0.35,
+    "flangerMix": 0.0,
+    "flangerRate": 0.12,
+    "flangerFb": 0.35,
+    "phaserMix": 0.0,
+    "phaserRate": 0.1,
+    "phaserFb": 0.35,
+    "shiftMix": 0.0,
+    "shiftHz": 0.0,
+    "delayMix": 0.0,
+    "delayTime": 0.38,
+    "delayFb": 0.3,
+    "tapeEcho": true,
+    "hallMix": 0.0,
+    "hallSize": 0.5,
+    "hallDecay": 0.45,
+    "noiseGen": 0.0,
+    "stereoWidth": 1.0,
+    "darkness": 0.0
+  },
+  "oldSchool": {
+    "attackSharpness": 0.0,
+    "upperHarmonics": 0.0,
+    "keyboardDistortion": 0.0,
+    "pitchInstability": 0.0,
+    "analogSaturation": 0.0,
+    "cassetteCrunch": 0.0,
+    "transientEmphasis": 0.0,
+    "monoWidth": 1.0,
+    "tremoloDepth": 0.0,
+    "organNasality": 0.0
+  }
+}

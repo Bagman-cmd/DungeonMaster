@@ -1,0 +1,39 @@
+# CMake / build output
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+/Makefile
+/build.ninja
+/.ninja_*
+
+# Compiled plugin and application artifacts
+*.vst3/
+*.vst3
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.sdf
+*.opensdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
