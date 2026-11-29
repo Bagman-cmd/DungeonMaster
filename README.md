@@ -5,10 +5,10 @@
 ## Screenshots
 
 ### Main Interface
-![DUNGEON MASTER Main Interface](screenshots/main-interface.png)
+![DUNGEON MASTER Main Interface](Screenshots/main-interface.png)
 
 ### Preset Vault
-![Preset Vault](screenshots/preset-vault.png)
+![Preset Vault](Screenshots/preset-vault.png)
 
 ### Dark Dungeon Synthesizer · Medieval Instrument · VST3
 
